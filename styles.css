@@ -1,0 +1,49 @@
+/* MAISON SELU — Editorial Salon Styles */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+[data-ba-range] {
+  touch-action: pan-y;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* Smooth focus ring aligned with brand palette */
+:focus-visible {
+  outline: 2px solid #633C43;
+  outline-offset: 2px;
+}
+
+/* Hide horizontal scrollbar for editorial services slider */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Subtle matte/pre-treatment tone for single-photo before/after sliders */
+.ba-before-filter {
+  filter: saturate(0.68) contrast(0.92) brightness(0.95);
+}

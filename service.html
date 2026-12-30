@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAISON SELU — Salon Services &amp; Looks</title>
+  <meta name="description" content="Explore personalized hair, nail, skincare, blowout, ritual, and brow & lash experiences at MAISON SELU.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'warm-ivory': '#FAF7F2',
+            'soft-cream': '#F2EAE1',
+            'muted-blush': '#D9B7AF',
+            'dusty-rose': '#B77C78',
+            'deep-burgundy': '#633C43',
+            'espresso-brown': '#332923',
+            'champagne': '#C5A47A',
+            'pure-white': '#FFFFFF',
+            'espresso-muted': '#5F524B',
+            'hairline': '#E5DDD4',
+            'burgundy-hover': '#49262D',
+          },
+          borderRadius: {
+            'none': '0px',
+            'xs': '2px',
+            'sm': '4px',
+            'DEFAULT': '8px',
+            'md': '12px',
+            'lg': '16px',
+            'xl': '24px',
+            'full': '9999px',
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+            'section-sm': '48px',
+            'section-md': '72px',
+            'section-lg': '96px',
+          },
+          fontFamily: {
+            'display': ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            'headline': ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            'title': ['"DM Sans"', 'system-ui', 'sans-serif'],
+            'body': ['"DM Sans"', 'system-ui', 'sans-serif'],
+            'label': ['"DM Sans"', 'system-ui', 'sans-serif'],
+          },
+          fontSize: {
+            'display-xl': ['64px', { lineHeight: '70px', letterSpacing: '-0.5px', fontWeight: '500' }],
+            'display-xl-mobile': ['38px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '500' }],
+            'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.25px', fontWeight: '500' }],
+            'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.15px', fontWeight: '500' }],
+            'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '500' }],
+            'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+            'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+            'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+            'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+            'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-sm': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+            'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.5px', fontWeight: '600' }],
+            'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.8px', fontWeight: '600' }],
+            'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1.5px', fontWeight: '500' }],
+          },
+          transitionDuration: {
+            'state-change': '180ms',
+            'surface-enter': '300ms',
+            'image-hover': '400ms',
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@400;500;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-warm-ivory text-espresso-brown font-body antialiased selection:bg-muted-blush selection:text-espresso-brown">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- HEADER -->
+    <header class="sticky top-0 z-40 bg-warm-ivory/95 backdrop-blur-sm border-b border-hairline">
+      <div class="max-w-[1280px] mx-auto px-gutter-md sm:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <button id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-10 h-10 -ml-2 text-espresso-brown hover:text-deep-burgundy transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">menu</span>
+          </button>
+          <a href="index.html" class="flex items-center gap-gutter-sm shrink-0">
+            <span class="font-headline text-[22px] sm:text-headline-md text-espresso-brown tracking-widest uppercase">MAISON SELU</span>
+          </a>
+        </div>
+
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="index.html#home" class="text-espresso-muted hover:text-deep-burgundy transition-colors"><span class="font-label text-label-md uppercase">Home</span></a>
+          <a href="index.html#about" class="text-espresso-muted hover:text-deep-burgundy transition-colors"><span class="font-label text-label-md uppercase">About</span></a>
+          <a href="index.html#services" class="text-espresso-brown hover:text-deep-burgundy transition-colors"><span class="font-label text-label-md uppercase">Services</span></a>
+          <a href="index.html#transformations" class="text-espresso-muted hover:text-deep-burgundy transition-colors"><span class="font-label text-label-md uppercase">Transformations</span></a>
+          <a href="index.html#gallery" class="text-espresso-muted hover:text-deep-burgundy transition-colors"><span class="font-label text-label-md uppercase">Gallery</span></a>
+          <a href="index.html#membership" class="text-espresso-muted hover:text-deep-burgundy transition-colors"><span class="font-label text-label-md uppercase">Membership</span></a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <button id="header-book-btn" type="button" data-open-booking data-booking-service="General Consultation" class="inline-flex items-center justify-center px-gutter-md sm:px-gutter-lg py-gutter-sm bg-deep-burgundy text-pure-white rounded-sm uppercase tracking-widest transition-colors duration-state-change hover:bg-burgundy-hover">
+            <span class="font-label text-[11px] sm:text-label-md hidden sm:inline">Book Your Appointment</span>
+            <span class="font-label text-[11px] sm:hidden">Book Now</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-nav-drawer" class="lg:hidden hidden border-t border-hairline bg-warm-ivory" role="dialog" aria-label="Mobile Navigation">
+        <nav class="max-w-[1280px] mx-auto px-gutter-lg py-gutter-lg flex flex-col gap-gutter-md">
+          <a href="index.html#home" class="mobile-nav-link py-gutter-xs font-label text-label-md uppercase text-espresso-muted hover:text-deep-burgundy">Home</a>
+          <a href="index.html#about" class="mobile-nav-link py-gutter-xs font-label text-label-md uppercase text-espresso-muted hover:text-deep-burgundy">About</a>
+          <a href="index.html#services" class="mobile-nav-link py-gutter-xs font-label text-label-md uppercase text-espresso-brown hover:text-deep-burgundy">Services</a>
+          <a href="index.html#transformations" class="mobile-nav-link py-gutter-xs font-label text-label-md uppercase text-espresso-muted hover:text-deep-burgundy">Transformations</a>
+          <a href="index.html#gallery" class="mobile-nav-link py-gutter-xs font-label text-label-md uppercase text-espresso-muted hover:text-deep-burgundy">Gallery</a>
+          <a href="index.html#membership" class="mobile-nav-link py-gutter-xs font-label text-label-md uppercase text-espresso-muted hover:text-deep-burgundy">Membership</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- SERVICE CATEGORY SWITCHER & HERO -->
+      <section class="bg-soft-cream border-b border-hairline py-section-sm md:py-section-md">
+        <div class="max-w-[1280px] mx-auto px-gutter-md sm:px-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+            <a href="index.html#services" class="inline-flex items-center gap-gutter-xs text-espresso-muted hover:text-deep-burgundy transition-colors">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+              <span class="font-label text-label-sm uppercase">Back to All Services</span>
+            </a>
+
+            <div id="service-tabs" class="flex flex-wrap items-center gap-2" role="navigation" aria-label="Service Categories"></div>
+          </div>
+
+          <div class="grid grid-cols-12 gap-gutter-xl items-center pt-gutter-sm">
+            <div class="col-span-12 lg:col-span-7 flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <span class="w-8 h-px bg-champagne" aria-hidden="true"></span>
+                <span id="service-eyebrow" class="font-label text-label-md uppercase text-deep-burgundy">01 · Hair</span>
+              </div>
+              <h1 id="service-title" class="font-display text-display-xl-mobile md:text-display-lg text-espresso-brown text-balance">
+                Hair Styling &amp; Color
+              </h1>
+              <p id="service-description" class="font-body text-body-lg text-espresso-muted max-w-prose text-pretty">
+                Discover personalized cuts, dimensional color, and effortless styling designed around your natural texture and lifestyle.
+              </p>
+              <div class="pt-gutter-xs flex flex-wrap items-center gap-gutter-md">
+                <button id="service-hero-book" type="button" data-open-booking data-booking-service="Hair Styling & Color" class="inline-flex items-center justify-center px-gutter-xl py-gutter-md bg-deep-burgundy text-pure-white rounded-sm uppercase tracking-widest hover:bg-burgundy-hover transition-colors duration-state-change">
+                  <span class="font-label text-label-md">Book Your Appointment</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col-span-12 lg:col-span-5">
+              <div class="rounded-xl overflow-hidden border border-hairline bg-warm-ivory aspect-[4/3]">
+                <img id="service-hero-img" src="images/image_2.png" alt="" class="w-full h-full object-cover">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MULTIPLE LOOKS & TREATMENTS GRID -->
+      <section class="bg-warm-ivory py-section-md md:py-section-lg">
+        <div class="max-w-[1280px] mx-auto px-gutter-md sm:px-gutter-xl flex flex-col gap-gutter-xl">
+          <header class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md uppercase text-deep-burgundy">Curated Menu &amp; Looks</span>
+              <h2 id="service-grid-heading" class="font-display text-display-lg-mobile md:text-headline-lg text-espresso-brown">Signature Styles &amp; Treatments</h2>
+            </div>
+            <span class="font-body text-body-sm text-espresso-muted">Select any look below to reserve your appointment.</span>
+          </header>
+
+          <div id="service-looks-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-xl"></div>
+        </div>
+      </section>
+
+      <!-- BOOKING CTA SECTION -->
+      <section class="bg-deep-burgundy py-section-md text-center">
+        <div class="max-w-2xl mx-auto px-gutter-md sm:px-gutter-xl flex flex-col items-center gap-gutter-lg">
+          <span class="w-12 h-px bg-champagne" aria-hidden="true"></span>
+          <h2 class="font-display text-display-lg-mobile md:text-display-lg text-warm-ivory text-balance">
+            Ready for a Little Time for You?
+          </h2>
+          <p class="font-body text-body-lg text-muted-blush text-pretty">
+            Your next beauty experience is just one appointment away.
+          </p>
+          <button id="service-bottom-book" type="button" data-open-booking data-booking-service="General Consultation" class="inline-flex items-center justify-center px-gutter-xl py-gutter-md bg-warm-ivory text-deep-burgundy rounded-sm uppercase tracking-widest hover:bg-pure-white transition-colors duration-state-change">
+            <span class="font-label text-label-md">Book Your Appointment</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-warm-ivory border-t border-hairline py-gutter-xl">
+      <div class="max-w-[1280px] mx-auto px-gutter-md sm:px-gutter-xl flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <span class="font-headline text-headline-sm text-espresso-brown tracking-widest uppercase">MAISON SELU</span>
+        <span class="font-body text-body-sm text-espresso-muted">© 2026 MAISON SELU. Beauty That Feels Like You.</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- BOOKING MODAL -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-espresso-brown/60 backdrop-blur-sm p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="booking-modal-title">
+    <div class="bg-warm-ivory border border-hairline rounded-lg max-w-lg w-full p-gutter-lg sm:p-gutter-xl shadow-xl relative max-h-[90vh] overflow-y-auto">
+      <button id="booking-modal-close" type="button" aria-label="Close booking dialog" class="absolute top-gutter-md right-gutter-md w-9 h-9 inline-flex items-center justify-center rounded-full text-espresso-muted hover:text-espresso-brown hover:bg-soft-cream transition-colors">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+
+      <div id="booking-form-view" class="flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs pr-8">
+          <span class="font-label text-label-sm uppercase text-deep-burgundy">Concierge Request</span>
+          <h2 id="booking-modal-title" class="font-display text-headline-lg text-espresso-brown">Reserve Your Moment.</h2>
+          <p class="font-body text-body-sm text-espresso-muted">Share your preferred service and timing, and our studio concierge will confirm your appointment.</p>
+        </div>
+
+        <form id="booking-form" class="flex flex-col gap-gutter-md pt-gutter-xs">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="booking-service" class="font-label text-label-sm uppercase text-espresso-brown">Experience</label>
+            <input id="booking-service" type="text" class="px-gutter-md py-gutter-sm bg-pure-white border border-hairline rounded-sm font-body text-body-sm text-espresso-brown focus:border-deep-burgundy focus:ring-0">
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="booking-name" class="font-label text-label-sm uppercase text-espresso-brown">Full Name</label>
+              <input id="booking-name" type="text" required placeholder="Claire Miller" class="px-gutter-md py-gutter-sm bg-pure-white border border-hairline rounded-sm font-body text-body-sm text-espresso-brown placeholder:text-espresso-muted/60 focus:border-deep-burgundy focus:ring-0">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="booking-email" class="font-label text-label-sm uppercase text-espresso-brown">Email</label>
+              <input id="booking-email" type="email" required placeholder="you@example.com" class="px-gutter-md py-gutter-sm bg-pure-white border border-hairline rounded-sm font-body text-body-sm text-espresso-brown placeholder:text-espresso-muted/60 focus:border-deep-burgundy focus:ring-0">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="booking-date" class="font-label text-label-sm uppercase text-espresso-brown">Preferred Date</label>
+              <input id="booking-date" type="date" required class="px-gutter-md py-gutter-sm bg-pure-white border border-hairline rounded-sm font-body text-body-sm text-espresso-brown focus:border-deep-burgundy focus:ring-0">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="booking-window" class="font-label text-label-sm uppercase text-espresso-brown">Time Window</label>
+              <select id="booking-window" class="px-gutter-md py-gutter-sm bg-pure-white border border-hairline rounded-sm font-body text-body-sm text-espresso-brown focus:border-deep-burgundy focus:ring-0">
+                <option value="Morning (9:00 AM – 12:00 PM)">Morning (9:00 AM – 12:00 PM)</option>
+                <option value="Afternoon (12:00 PM – 4:00 PM)">Afternoon (12:00 PM – 4:00 PM)</option>
+                <option value="Evening (4:00 PM – 7:00 PM)">Evening (4:00 PM – 7:00 PM)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="booking-notes" class="font-label text-label-sm uppercase text-espresso-brown">Notes (Optional)</label>
+            <textarea id="booking-notes" rows="2" placeholder="Share any preferences, hair/skin goals, or stylist requests..." class="px-gutter-md py-gutter-sm bg-pure-white border border-hairline rounded-sm font-body text-body-sm text-espresso-brown placeholder:text-espresso-muted/60 focus:border-deep-burgundy focus:ring-0"></textarea>
+          </div>
+
+          <button type="submit" class="mt-gutter-xs w-full inline-flex items-center justify-center px-gutter-xl py-gutter-md bg-deep-burgundy text-pure-white rounded-sm uppercase tracking-widest hover:bg-burgundy-hover transition-colors duration-state-change">
+            <span class="font-label text-label-md">Request Appointment</span>
+          </button>
+        </form>
+      </div>
+
+      <div id="booking-success-view" class="hidden flex-col items-center text-center gap-gutter-md py-gutter-lg">
+        <span class="w-12 h-12 rounded-full bg-soft-cream border border-champagne flex items-center justify-center text-deep-burgundy">
+          <span class="material-symbols-outlined text-[24px]" aria-hidden="true">check</span>
+        </span>
+        <h3 class="font-display text-headline-lg text-espresso-brown">Request Received.</h3>
+        <p id="booking-success-copy" class="font-body text-body-md text-espresso-muted text-pretty">
+          Thank you. Our concierge will follow up shortly to finalize your appointment.
+        </p>
+        <button id="booking-done-btn" type="button" class="mt-gutter-sm inline-flex items-center justify-center px-gutter-xl py-gutter-sm bg-deep-burgundy text-pure-white rounded-sm uppercase tracking-widest hover:bg-burgundy-hover transition-colors">
+          <span class="font-label text-label-md">Return to Services</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="service.js"></script>
+</body>
+</html>

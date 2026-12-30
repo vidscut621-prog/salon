@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAISON SELU — Beauty That Feels Like You.</title>
+  <meta name="description" content="MAISON SELU is a premium hair, nail, and skincare salon. Thoughtful beauty experiences, personalized care, and a little time to feel your absolute best.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    /** @type {import('tailwindcss').Config} */
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'warm-ivory': '#FAF7F2',
+            'soft-cream': '#F2EAE1',
+            'muted-blush': '#D9B7AF',
+            'dusty-rose': '#B77C78',
+            'deep-burgundy': '#633C43',
+            'espresso-brown': '#332923',
+            'champagne': '#C5A47A',
+            'pure-white': '#FFFFFF',
+            'espresso-muted': '#5F524B',
+            'hairline': '#E5DDD4',
+            'burgundy-hover': '#49262D',
+          },
+          borderRadius: {
+            'none': '0px',
+            'xs': '2px',
+            'sm': '4px',
+            'DEFAULT': '8px',
+            'md': '12px',
+            'lg': '16px',
+            'xl': '24px',
+            'full': '9999px',
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+            'section-sm': '48px',
+            'section-md': '72px',
+            'section-lg': '96px',
+          },
+          fontFamily: {
+            'display': ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            'headline': ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            'title': ['"DM Sans"', 'system-ui', 'sans-serif'],
+            'body': ['"DM Sans"', 'system-ui', 'sans-serif'],
+            'label': ['"DM Sans"', 'system-ui', 'sans-serif'],
+          },
+          fontSize: {
+            'display-xl': ['64px', { lineHeight: '70px', letterSpacing: '-0.5px', fontWeight: '500' }],
+            'display-xl-mobile': ['38px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '500' }],
+            'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.25px', fontWeight: '500' }],
+            'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.15px', fontWeight: '500' }],
+            'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '500' }],
+            'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+            'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+            'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+            'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+            'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-sm': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+            'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.5px', fontWeight: '600' }],
+            'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.8px', fontWeight: '600' }],
+            'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1.5px', fontWeight: '500' }],
+          },
+          transitionDuration: {
+            'state-change': '180ms',
+            'surface-enter': '300ms',
+            'image-hover': '400ms',
+          },
+          transitionTimingFunction: {
+            'state-change': 'ease-out',
+            'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+            'image-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@400;500;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-warm-ivory text-espresso-brown font-body antialiased selection:bg-muted-blush selection:text-espresso-brown">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- HEADER -->
+    <header class="sticky top-0 z-40 bg-warm-ivory/95 backdrop-blur-sm border-b border-hairline">
+      <div class="max-w-[1280px] mx-auto px-gutter-md sm:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md">
+        <!-- Mobile Hamburger + Wordmark -->
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <button id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-10 h-10 -ml-2 text-espresso-brown hover:text-deep-burgundy transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">menu</span>
+          </button>
+          <a href="#home" class="flex items-center gap-gutter-sm shrink-0">
+            <span class="font-headline text-[22px] sm:text-headline-md text-espresso-brown tracking-widest uppercase">MAISON SELU</span>
+          </a>
+        </div>
+
+        <!-- Desktop Center Navigation -->
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="#home" class="text-espresso-brown hover:text-deep-burgundy transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-md uppercase">Home</span>
+          </a>
+          <a href="#about" class="text-espresso-muted hover:text-deep-burgundy transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-md uppercase">About</span>
+          </a>
+          <a href="#services" class="text-espresso-muted hover:text-deep-burgundy transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-md uppercase">Services</span>
+          </a>
+          <a href="#transformations" class="text-espresso-muted hover:text-deep-burgundy transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-md uppercase">Transformations</span>
+          </a>
+          <a href="#gallery" class="text-espresso-muted hover:text-deep-burgundy transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-md uppercase">Gallery</span>
+          </a>
+          <a href="#membership" class="text-espresso-muted hover:text-deep-burgundy transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-md uppercase">Membership</span>
+          </a>
+        </nav>
+
+        <!-- Right Primary CTA (Visible on Mobile & Desktop) -->
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <button type="button" data-open-booking data-booking-service="General Consultation" class="inline-flex items-center justify-center px-gutter-md sm:px-gutter-lg py-gutter-sm bg-deep-burgundy text-pure-white rounded-sm uppercase tracking-widest transition-colors duration-state-change ease-state-change hover:bg-burgundy-hover">
+            <span class="font-label text-[11px] sm:text-label-md hidden sm:inline">Book Your Appointment</span>
+            <span class="font-label text-[11px] sm:hidden">Book Now</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav-drawer" class="lg:hidden hidden border-t border-hairline bg-warm-ivory" role="dialog" aria-label="Mobile Navigation">
+        <nav class="max-w-[1280px] mx-auto px-gutter-lg py-gutter-lg flex flex-col gap-gutter-md">
+          <a href="#home" class="mobile-nav-link py-gutter-xs font-label text-label-md uppercase text-espresso-brown hover:text-deep-burgundy">Home</a>
+          <a href="#about" class="mobile-nav-link py-gutter-xs font-label text-label-md uppercase text-espresso-muted hover:text-deep-burgundy">About</a>
+          <a href="#services" class="mobile-nav-link py-gutter-xs font-label text-label-md uppercase text-espresso-muted hover:text-deep-burgundy">Services</a>
+          <a href="#transformations" class="mobile-nav-link py-gutter-xs font-label text-label-md uppercase text-espresso-muted hover:text-deep-burgundy">Transformations</a>
+          <a href="#gallery" class="mobile-nav-link py-gutter-xs font-label text-label-md uppercase text-espresso-muted hover:text-deep-burgundy">Gallery</a>
+          <a href="#membership" class="mobile-nav-link py-gutter-xs font-label text-label-md uppercase text-espresso-muted hover:text-deep-burgundy">Membership</a>
+          <div class="pt-gutter-sm border-t border-hairline">
+            <button type="button" data-open-booking data-booking-service="General Consultation" class="w-full inline-flex items-center justify-center px-gutter-lg py-gutter-md bg-deep-burgundy text-pure-white rounded-sm uppercase tracking-widest hover:bg-burgundy-hover transition-colors duration-state-change">
+              <span class="font-label text-label-md">Book Your Appointment</span>
+            </button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- HERO SECTION -->
+      <section id="home" class="bg-warm-ivory pt-gutter-xl pb-section-sm md:pt-section-sm md:pb-section-md">
+        <div class="max-w-[1280px] mx-auto px-gutter-md sm:px-gutter-xl grid grid-cols-12 gap-gutter-xl items-center">
+          <!-- Left Editorial Column -->
+          <div class="col-span-12 lg:col-span-6 flex flex-col gap-gutter-lg lg:pr-gutter-lg">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-8 h-px bg-champagne" aria-hidden="true"></span>
+              <span class="font-label text-label-md uppercase text-deep-burgundy">Your Moment. Your Beauty. Your Way.</span>
+            </div>
+
+            <h1 class="font-display text-display-xl-mobile md:text-display-xl text-espresso-brown text-balance">
+              Beauty That Feels Like You.
+            </h1>
+
+            <p class="font-body text-body-lg text-espresso-muted max-w-prose text-pretty">
+              Thoughtful beauty experiences, personalized care and a little time to feel your absolute best.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <button type="button" data-open-booking data-booking-service="General Consultation" class="inline-flex items-center justify-center px-gutter-xl py-gutter-md bg-deep-burgundy text-pure-white rounded-sm uppercase tracking-widest transition-colors duration-state-change ease-state-change hover:bg-burgundy-hover">
+                <span class="font-label text-label-md">Book Your Experience</span>
+              </button>
+
+              <a href="#services" class="inline-flex items-center justify-center px-gutter-xl py-gutter-md bg-transparent text-espresso-brown border border-espresso-brown rounded-sm uppercase tracking-widest transition-colors duration-state-change ease-state-change hover:bg-soft-cream">
+                <span class="font-label text-label-md">Explore Services</span>
+              </a>
+            </div>
+
+            <div class="pt-gutter-md border-t border-hairline flex items-center gap-gutter-md">
+              <span class="font-label text-label-sm uppercase text-espresso-muted">Hair · Nails · Skincare</span>
+            </div>
+          </div>
+
+          <!-- Right Editorial Portrait -->
+          <div class="col-span-12 lg:col-span-6 relative">
+            <div class="relative rounded-xl overflow-hidden bg-soft-cream border border-hairline aspect-[4/5]">
+              <img src="images/image_1.png" alt="Stylish woman with healthy dimensional brunette hair and natural glowing makeup in warm studio light" class="w-full h-full object-cover">
+            </div>
+            <!-- Floating Editorial Label -->
+            <div class="absolute bottom-gutter-md left-gutter-md sm:bottom-gutter-lg sm:left-gutter-lg bg-warm-ivory/95 backdrop-blur-sm border border-champagne px-gutter-md sm:px-gutter-lg py-gutter-sm rounded-sm flex items-center gap-gutter-sm shadow-sm">
+              <span class="w-2 h-2 rounded-full bg-champagne shrink-0" aria-hidden="true"></span>
+              <span class="font-label text-label-sm uppercase text-espresso-brown">The Art of Feeling Beautiful</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRUST AND BRAND STRIP -->
+      <section aria-label="Brand Pillars" class="bg-soft-cream border-y border-hairline py-gutter-xl">
+        <div class="max-w-[1280px] mx-auto px-gutter-md sm:px-gutter-xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+          <div class="flex items-center justify-start sm:justify-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-deep-burgundy" aria-hidden="true">auto_awesome</span>
+            <span class="font-body text-body-md text-espresso-brown">Personalized Beauty.</span>
+          </div>
+          <div class="flex items-center justify-start sm:justify-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-deep-burgundy" aria-hidden="true">spa</span>
+            <span class="font-body text-body-md text-espresso-brown">Thoughtful Care.</span>
+          </div>
+          <div class="flex items-center justify-start sm:justify-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-deep-burgundy" aria-hidden="true">content_cut</span>
+            <span class="font-body text-body-md text-espresso-brown">Modern Techniques.</span>
+          </div>
+          <div class="flex items-center justify-start sm:justify-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-deep-burgundy" aria-hidden="true">favorite</span>
+            <span class="font-body text-body-md text-espresso-brown">A Welcoming Experience.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES SECTION -->
+      <section id="services" class="bg-warm-ivory py-section-md md:py-section-lg">
+        <div class="max-w-[1280px] mx-auto px-gutter-md sm:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <header class="max-w-2xl flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md uppercase text-deep-burgundy">The Maison Experience</span>
+              <h2 class="font-display text-display-lg-mobile md:text-display-lg text-espresso-brown text-balance">Beauty, Your Way.</h2>
+              <p class="font-body text-body-lg text-espresso-muted text-pretty">
+                From a fresh new look to the little details that make you feel amazing, explore beauty services designed around you.
+              </p>
+            </header>
+
+            <!-- Services Slider Controls -->
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <button id="services-prev" type="button" aria-label="Previous services" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-hairline bg-pure-white text-espresso-brown hover:border-espresso-brown transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+              </button>
+              <button id="services-next" type="button" aria-label="Next services" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-hairline bg-pure-white text-espresso-brown hover:border-espresso-brown transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Horizontal Services Slider Track -->
+          <div id="services-slider" class="flex gap-gutter-xl overflow-x-auto snap-x snap-mandatory scroll-smooth pb-gutter-sm no-scrollbar" role="region" aria-label="Salon Services Slider">
+            <!-- CARD 1: HAIR -->
+            <article class="service-slide snap-start shrink-0 w-[85%] sm:w-[62%] lg:w-[calc((100%-64px)/3)] bg-pure-white border border-hairline rounded-md overflow-hidden flex flex-col group">
+              <a href="service.html?category=hair" class="block aspect-[4/5] bg-soft-cream overflow-hidden relative">
+                <img src="images/image_2.png" alt="Healthy glossy brunette hair with dimensional highlights" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+                <div class="absolute bottom-gutter-sm right-gutter-sm flex items-center gap-1.5 bg-warm-ivory/90 backdrop-blur-sm px-2 py-1.5 rounded-sm border border-hairline">
+                  <img src="images/image_5.png" alt="" class="w-7 h-7 rounded-xs object-cover">
+                  <img src="images/image_11.png" alt="" class="w-7 h-7 rounded-xs object-cover">
+                  <img src="images/image_1.png" alt="" class="w-7 h-7 rounded-xs object-cover">
+                </div>
+              </a>
+              <div class="p-gutter-lg sm:p-gutter-xl flex flex-col flex-1 gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm uppercase text-espresso-muted">01 · Hair</span>
+                  <h3 class="font-headline text-headline-sm text-espresso-brown uppercase">
+                    <a href="service.html?category=hair" class="hover:text-deep-burgundy transition-colors">Hair Styling &amp; Color</a>
+                  </h3>
+                  <p class="font-body text-body-sm text-espresso-muted text-pretty">
+                    Discover personalized cuts, beautiful color and professional styling designed to complement your individual look.
+                  </p>
+                </header>
+                <ul class="grid grid-cols-2 gap-x-gutter-md gap-y-gutter-xs py-gutter-sm border-t border-hairline">
+                  <li><span class="font-body text-body-sm text-espresso-brown">Haircuts</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Balayage</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Highlights</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Hair Color</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Blowouts</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Hair Treatments</span></li>
+                </ul>
+                <footer class="mt-auto pt-gutter-sm">
+                  <a href="service.html?category=hair" class="inline-flex items-center gap-gutter-sm text-deep-burgundy border-b border-champagne pb-gutter-xs hover:text-burgundy-hover hover:border-deep-burgundy transition-colors duration-state-change ease-state-change">
+                    <span class="font-label text-label-md uppercase">Explore Hair</span>
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_right_alt</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+
+            <!-- CARD 2: NAILS -->
+            <article class="service-slide snap-start shrink-0 w-[85%] sm:w-[62%] lg:w-[calc((100%-64px)/3)] bg-pure-white border border-hairline rounded-md overflow-hidden flex flex-col group">
+              <a href="service.html?category=nails" class="block aspect-[4/5] bg-soft-cream overflow-hidden relative">
+                <img src="images/image_3.png" alt="Elegant sheer nude French manicure on natural hands" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+                <div class="absolute bottom-gutter-sm right-gutter-sm flex items-center gap-1.5 bg-warm-ivory/90 backdrop-blur-sm px-2 py-1.5 rounded-sm border border-hairline">
+                  <img src="images/image_7.png" alt="" class="w-7 h-7 rounded-xs object-cover">
+                  <img src="images/image_3.png" alt="" class="w-7 h-7 rounded-xs object-cover">
+                  <img src="images/image_10.png" alt="" class="w-7 h-7 rounded-xs object-cover">
+                </div>
+              </a>
+              <div class="p-gutter-lg sm:p-gutter-xl flex flex-col flex-1 gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm uppercase text-espresso-muted">02 · Nails</span>
+                  <h3 class="font-headline text-headline-sm text-espresso-brown uppercase">
+                    <a href="service.html?category=nails" class="hover:text-deep-burgundy transition-colors">Nail Care &amp; Artistry</a>
+                  </h3>
+                  <p class="font-body text-body-sm text-espresso-muted text-pretty">
+                    From beautifully polished classics to modern nail artistry, enjoy a manicure experience that feels uniquely yours.
+                  </p>
+                </header>
+                <ul class="grid grid-cols-2 gap-x-gutter-md gap-y-gutter-xs py-gutter-sm border-t border-hairline">
+                  <li><span class="font-body text-body-sm text-espresso-brown">Manicures</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Gel Nails</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Pedicures</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Nail Art</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Nail Extensions</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Nail Treatments</span></li>
+                </ul>
+                <footer class="mt-auto pt-gutter-sm">
+                  <a href="service.html?category=nails" class="inline-flex items-center gap-gutter-sm text-deep-burgundy border-b border-champagne pb-gutter-xs hover:text-burgundy-hover hover:border-deep-burgundy transition-colors duration-state-change ease-state-change">
+                    <span class="font-label text-label-md uppercase">Explore Nails</span>
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_right_alt</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+
+            <!-- CARD 3: SKINCARE -->
+            <article class="service-slide snap-start shrink-0 w-[85%] sm:w-[62%] lg:w-[calc((100%-64px)/3)] bg-pure-white border border-hairline rounded-md overflow-hidden flex flex-col group">
+              <a href="service.html?category=skincare" class="block aspect-[4/5] bg-soft-cream overflow-hidden relative">
+                <img src="images/image_4.png" alt="Woman with natural glowing skin receiving a relaxing facial treatment" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+                <div class="absolute bottom-gutter-sm right-gutter-sm flex items-center gap-1.5 bg-warm-ivory/90 backdrop-blur-sm px-2 py-1.5 rounded-sm border border-hairline">
+                  <img src="images/image_8.png" alt="" class="w-7 h-7 rounded-xs object-cover">
+                  <img src="images/image_10.png" alt="" class="w-7 h-7 rounded-xs object-cover">
+                  <img src="images/image_12.png" alt="" class="w-7 h-7 rounded-xs object-cover">
+                </div>
+              </a>
+              <div class="p-gutter-lg sm:p-gutter-xl flex flex-col flex-1 gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm uppercase text-espresso-muted">03 · Skincare</span>
+                  <h3 class="font-headline text-headline-sm text-espresso-brown uppercase">
+                    <a href="service.html?category=skincare" class="hover:text-deep-burgundy transition-colors">Skincare &amp; Facials</a>
+                  </h3>
+                  <p class="font-body text-body-sm text-espresso-muted text-pretty">
+                    Take a moment to recharge with personalized skincare experiences focused on comfort, care and healthy-looking skin.
+                  </p>
+                </header>
+                <ul class="grid grid-cols-2 gap-x-gutter-md gap-y-gutter-xs py-gutter-sm border-t border-hairline">
+                  <li><span class="font-body text-body-sm text-espresso-brown">Hydrating Facials</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Deep Cleansing</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Brightening Treatments</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Rejuvenating Facials</span></li>
+                  <li class="col-span-2"><span class="font-body text-body-sm text-espresso-brown">Relaxing Treatments</span></li>
+                </ul>
+                <footer class="mt-auto pt-gutter-sm">
+                  <a href="service.html?category=skincare" class="inline-flex items-center gap-gutter-sm text-deep-burgundy border-b border-champagne pb-gutter-xs hover:text-burgundy-hover hover:border-deep-burgundy transition-colors duration-state-change ease-state-change">
+                    <span class="font-label text-label-md uppercase">Explore Skincare</span>
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_right_alt</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+
+            <!-- CARD 4: BLOWOUTS & STYLING -->
+            <article class="service-slide snap-start shrink-0 w-[85%] sm:w-[62%] lg:w-[calc((100%-64px)/3)] bg-pure-white border border-hairline rounded-md overflow-hidden flex flex-col group">
+              <a href="service.html?category=blowouts" class="block aspect-[4/5] bg-soft-cream overflow-hidden relative">
+                <img src="images/image_11.png" alt="Stylist finishing soft editorial waves in natural daylight" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+                <div class="absolute bottom-gutter-sm right-gutter-sm flex items-center gap-1.5 bg-warm-ivory/90 backdrop-blur-sm px-2 py-1.5 rounded-sm border border-hairline">
+                  <img src="images/image_1.png" alt="" class="w-7 h-7 rounded-xs object-cover">
+                  <img src="images/image_2.png" alt="" class="w-7 h-7 rounded-xs object-cover">
+                  <img src="images/image_5.png" alt="" class="w-7 h-7 rounded-xs object-cover">
+                </div>
+              </a>
+              <div class="p-gutter-lg sm:p-gutter-xl flex flex-col flex-1 gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm uppercase text-espresso-muted">04 · Styling</span>
+                  <h3 class="font-headline text-headline-sm text-espresso-brown uppercase">
+                    <a href="service.html?category=blowouts" class="hover:text-deep-burgundy transition-colors">Signature Blowouts &amp; Events</a>
+                  </h3>
+                  <p class="font-body text-body-sm text-espresso-muted text-pretty">
+                    Effortless volume, soft movement, and polished event styling crafted to hold beautifully from morning to evening.
+                  </p>
+                </header>
+                <ul class="grid grid-cols-2 gap-x-gutter-md gap-y-gutter-xs py-gutter-sm border-t border-hairline">
+                  <li><span class="font-body text-body-sm text-espresso-brown">Signature Blowouts</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Soft Waves</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Bridal Styling</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Editorial Updos</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Silk Press</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Gloss Finish</span></li>
+                </ul>
+                <footer class="mt-auto pt-gutter-sm">
+                  <a href="service.html?category=blowouts" class="inline-flex items-center gap-gutter-sm text-deep-burgundy border-b border-champagne pb-gutter-xs hover:text-burgundy-hover hover:border-deep-burgundy transition-colors duration-state-change ease-state-change">
+                    <span class="font-label text-label-md uppercase">Explore Styling</span>
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_right_alt</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+
+            <!-- CARD 5: SPA & RITUALS -->
+            <article class="service-slide snap-start shrink-0 w-[85%] sm:w-[62%] lg:w-[calc((100%-64px)/3)] bg-pure-white border border-hairline rounded-md overflow-hidden flex flex-col group">
+              <a href="service.html?category=rituals" class="block aspect-[4/5] bg-soft-cream overflow-hidden relative">
+                <img src="images/image_10.png" alt="Botanical apothecary oils and restorative spa ritual tray" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+                <div class="absolute bottom-gutter-sm right-gutter-sm flex items-center gap-1.5 bg-warm-ivory/90 backdrop-blur-sm px-2 py-1.5 rounded-sm border border-hairline">
+                  <img src="images/image_9.png" alt="" class="w-7 h-7 rounded-xs object-cover">
+                  <img src="images/image_4.png" alt="" class="w-7 h-7 rounded-xs object-cover">
+                  <img src="images/image_12.png" alt="" class="w-7 h-7 rounded-xs object-cover">
+                </div>
+              </a>
+              <div class="p-gutter-lg sm:p-gutter-xl flex flex-col flex-1 gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm uppercase text-espresso-muted">05 · Rituals</span>
+                  <h3 class="font-headline text-headline-sm text-espresso-brown uppercase">
+                    <a href="service.html?category=rituals" class="hover:text-deep-burgundy transition-colors">Scalp &amp; Hand Spa Rituals</a>
+                  </h3>
+                  <p class="font-body text-body-sm text-espresso-muted text-pretty">
+                    Unhurried botanical rituals designed to soothe tension, deeply nourish hair and skin, and restore quiet calm.
+                  </p>
+                </header>
+                <ul class="grid grid-cols-2 gap-x-gutter-md gap-y-gutter-xs py-gutter-sm border-t border-hairline">
+                  <li><span class="font-body text-body-sm text-espresso-brown">Scalp Detox</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Steam Hydration</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Paraffin Hand Care</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Aromatherapy</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Bond Repair Mask</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Gua Sha Massage</span></li>
+                </ul>
+                <footer class="mt-auto pt-gutter-sm">
+                  <a href="service.html?category=rituals" class="inline-flex items-center gap-gutter-sm text-deep-burgundy border-b border-champagne pb-gutter-xs hover:text-burgundy-hover hover:border-deep-burgundy transition-colors duration-state-change ease-state-change">
+                    <span class="font-label text-label-md uppercase">Explore Rituals</span>
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_right_alt</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+
+            <!-- CARD 6: BROWS & LASHES -->
+            <article class="service-slide snap-start shrink-0 w-[85%] sm:w-[62%] lg:w-[calc((100%-64px)/3)] bg-pure-white border border-hairline rounded-md overflow-hidden flex flex-col group">
+              <a href="service.html?category=brows-lashes" class="block aspect-[4/5] bg-soft-cream overflow-hidden relative">
+                <img src="images/image_1.png" alt="Natural brow and lash framing with soft editorial makeup" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+                <div class="absolute bottom-gutter-sm right-gutter-sm flex items-center gap-1.5 bg-warm-ivory/90 backdrop-blur-sm px-2 py-1.5 rounded-sm border border-hairline">
+                  <img src="images/image_8.png" alt="" class="w-7 h-7 rounded-xs object-cover">
+                  <img src="images/image_4.png" alt="" class="w-7 h-7 rounded-xs object-cover">
+                  <img src="images/image_12.png" alt="" class="w-7 h-7 rounded-xs object-cover">
+                </div>
+              </a>
+              <div class="p-gutter-lg sm:p-gutter-xl flex flex-col flex-1 gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm uppercase text-espresso-muted">06 · Framing</span>
+                  <h3 class="font-headline text-headline-sm text-espresso-brown uppercase">
+                    <a href="service.html?category=brows-lashes" class="hover:text-deep-burgundy transition-colors">Brows &amp; Lash Framing</a>
+                  </h3>
+                  <p class="font-body text-body-sm text-espresso-muted text-pretty">
+                    Subtle, natural-looking definition that opens the eyes and simplifies your everyday beauty routine.
+                  </p>
+                </header>
+                <ul class="grid grid-cols-2 gap-x-gutter-md gap-y-gutter-xs py-gutter-sm border-t border-hairline">
+                  <li><span class="font-body text-body-sm text-espresso-brown">Brow Shaping</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Brow Lamination</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Lash Lift &amp; Tint</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Custom Tinting</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Keratin Conditioning</span></li>
+                  <li><span class="font-body text-body-sm text-espresso-brown">Gentle Waxing</span></li>
+                </ul>
+                <footer class="mt-auto pt-gutter-sm">
+                  <a href="service.html?category=brows-lashes" class="inline-flex items-center gap-gutter-sm text-deep-burgundy border-b border-champagne pb-gutter-xs hover:text-burgundy-hover hover:border-deep-burgundy transition-colors duration-state-change ease-state-change">
+                    <span class="font-label text-label-md uppercase">Explore Brows &amp; Lashes</span>
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_right_alt</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+          </div>
+
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span class="font-label text-label-sm uppercase text-espresso-muted">Slide to explore all 6 salon experiences · Click any service to view looks</span>
+            <div id="services-dots" class="flex items-center gap-2" aria-label="Services slider pages"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SIGNATURE BEFORE & AFTER SECTION -->
+      <section id="transformations" class="bg-soft-cream py-section-md md:py-section-lg border-y border-hairline">
+        <div class="max-w-[1280px] mx-auto px-gutter-md sm:px-gutter-xl flex flex-col gap-gutter-xl">
+          <header class="text-center max-w-2xl mx-auto flex flex-col gap-gutter-sm items-center">
+            <span class="font-label text-label-md uppercase text-deep-burgundy">Real Beauty. Beautiful Change.</span>
+            <h2 class="font-display text-display-lg-mobile md:text-display-lg text-espresso-brown text-balance">See the Difference. Feel the Confidence.</h2>
+            <p class="font-body text-body-lg text-espresso-muted text-pretty">
+              Explore the artistry and attention to detail behind every beauty experience.
+            </p>
+          </header>
+
+          <!-- Featured Interactive Hair Comparison Slider -->
+          <div class="bg-pure-white p-gutter-sm sm:p-gutter-md rounded-lg border border-hairline">
+            <div data-ba-slider class="relative w-full aspect-[4/3] sm:aspect-[16/9] rounded-md overflow-hidden select-none bg-warm-ivory">
+              <!-- After Image (Full Base) -->
+              <img src="images/image_5.png" alt="After: Luminous espresso-brunette hair with warm dimensional highlights" class="absolute inset-0 w-full h-full object-cover">
+              <!-- Before Image (Clipped Left) -->
+              <div data-ba-before-layer class="absolute inset-0 overflow-hidden" style="width: 50%;">
+                <img data-ba-before-img src="images/image_6.png" alt="Before: Dry unstyled medium-brown hair" class="absolute inset-0 h-full object-cover max-w-none" style="width: 100%; min-width: 100%;">
+              </div>
+
+              <!-- Labels -->
+              <div class="absolute top-gutter-sm left-gutter-sm sm:top-gutter-md sm:left-gutter-md bg-warm-ivory/95 border border-hairline px-gutter-sm sm:px-gutter-md py-gutter-xs rounded-sm pointer-events-none">
+                <span class="font-label text-label-sm uppercase text-espresso-brown">Before</span>
+              </div>
+              <div class="absolute top-gutter-sm right-gutter-sm sm:top-gutter-md sm:right-gutter-md bg-warm-ivory/95 border border-hairline px-gutter-sm sm:px-gutter-md py-gutter-xs rounded-sm pointer-events-none">
+                <span class="font-label text-label-sm uppercase text-espresso-brown">After</span>
+              </div>
+
+              <!-- Vertical Divider & Circular Handle -->
+              <div data-ba-divider class="absolute top-0 bottom-0 w-0.5 bg-pure-white pointer-events-none" style="left: 50%;">
+                <div class="absolute top-1/2 -translate-x-1/2 -translate-y-1/2 w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-pure-white border border-champagne flex items-center justify-center shadow-md">
+                  <span class="material-symbols-outlined text-title-lg text-espresso-brown" aria-hidden="true">compare_arrows</span>
+                </div>
+              </div>
+
+              <!-- Accessible Range Input Overlay -->
+              <input data-ba-range type="range" min="10" max="90" value="50" aria-label="Compare before and after hair transformation" class="absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-10">
+            </div>
+            <div class="pt-gutter-md px-gutter-xs flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-xs">
+              <span class="font-headline text-headline-sm text-espresso-brown">Hair Color &amp; Gloss Transformation</span>
+              <span class="font-label text-label-sm uppercase text-espresso-muted">Drag slider to compare</span>
+            </div>
+          </div>
+
+          <!-- Supporting Interactive Transformation Sliders -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl">
+            <article class="bg-pure-white border border-hairline rounded-md p-gutter-md flex flex-col gap-gutter-md">
+              <div data-ba-slider class="relative aspect-[4/3] rounded-sm overflow-hidden select-none bg-warm-ivory">
+                <img src="images/image_7.png" alt="After: Nail artistry transformation with sheer blush builder gel" class="absolute inset-0 w-full h-full object-cover">
+                <div data-ba-before-layer class="absolute inset-0 overflow-hidden" style="width: 50%;">
+                  <img data-ba-before-img src="images/image_7.png" alt="Before: Natural unpolished nails" class="absolute inset-0 h-full object-cover max-w-none ba-before-filter" style="width: 100%; min-width: 100%;">
+                </div>
+                <div data-ba-divider class="absolute inset-y-0 w-0.5 bg-pure-white pointer-events-none" style="left: 50%;">
+                  <div class="absolute top-1/2 -translate-x-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-pure-white border border-champagne flex items-center justify-center shadow-sm">
+                    <span class="material-symbols-outlined text-body-md text-espresso-brown" aria-hidden="true">compare_arrows</span>
+                  </div>
+                </div>
+                <span class="absolute top-gutter-sm left-gutter-sm bg-warm-ivory/95 px-gutter-sm py-gutter-xs rounded-xs font-label text-label-sm uppercase text-espresso-brown pointer-events-none">Before</span>
+                <span class="absolute top-gutter-sm right-gutter-sm bg-warm-ivory/95 px-gutter-sm py-gutter-xs rounded-xs font-label text-label-sm uppercase text-espresso-brown pointer-events-none">After</span>
+                <input data-ba-range type="range" min="10" max="90" value="50" aria-label="Compare before and after nail transformation" class="absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-10">
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-gutter-xs px-gutter-xs">
+                <h3 class="font-headline text-headline-sm text-espresso-brown">Nail Care &amp; Builder Gel</h3>
+                <span class="font-label text-label-sm uppercase text-espresso-muted">Sheer Blush Finish · Drag to Compare</span>
+              </div>
+            </article>
+
+            <article class="bg-pure-white border border-hairline rounded-md p-gutter-md flex flex-col gap-gutter-md">
+              <div data-ba-slider class="relative aspect-[4/3] rounded-sm overflow-hidden select-none bg-warm-ivory">
+                <img src="images/image_8.png" alt="After: Restored radiance from hydrating facial" class="absolute inset-0 w-full h-full object-cover">
+                <div data-ba-before-layer class="absolute inset-0 overflow-hidden" style="width: 50%;">
+                  <img data-ba-before-img src="images/image_8.png" alt="Before: Dull dehydrated skin" class="absolute inset-0 h-full object-cover max-w-none ba-before-filter" style="width: 100%; min-width: 100%;">
+                </div>
+                <div data-ba-divider class="absolute inset-y-0 w-0.5 bg-pure-white pointer-events-none" style="left: 50%;">
+                  <div class="absolute top-1/2 -translate-x-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-pure-white border border-champagne flex items-center justify-center shadow-sm">
+                    <span class="material-symbols-outlined text-body-md text-espresso-brown" aria-hidden="true">compare_arrows</span>
+                  </div>
+                </div>
+                <span class="absolute top-gutter-sm left-gutter-sm bg-warm-ivory/95 px-gutter-sm py-gutter-xs rounded-xs font-label text-label-sm uppercase text-espresso-brown pointer-events-none">Before</span>
+                <span class="absolute top-gutter-sm right-gutter-sm bg-warm-ivory/95 px-gutter-sm py-gutter-xs rounded-xs font-label text-label-sm uppercase text-espresso-brown pointer-events-none">After</span>
+                <input data-ba-range type="range" min="10" max="90" value="50" aria-label="Compare before and after skincare transformation" class="absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-10">
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-gutter-xs px-gutter-xs">
+                <h3 class="font-headline text-headline-sm text-espresso-brown">Hydrating &amp; Brightening Facial</h3>
+                <span class="font-label text-label-sm uppercase text-espresso-muted">Restored Radiance · Drag to Compare</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- EDITORIAL BEAUTY GALLERY -->
+      <section id="gallery" class="bg-warm-ivory py-section-md md:py-section-lg">
+        <div class="max-w-[1280px] mx-auto px-gutter-md sm:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <header class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md uppercase text-deep-burgundy">A Little Beauty Inspiration.</span>
+              <h2 class="font-display text-display-lg-mobile md:text-display-lg text-espresso-brown text-balance">Inside the World of MAISON SELU.</h2>
+            </header>
+            <button type="button" data-open-lightbox="0" class="inline-flex items-center justify-center px-gutter-xl py-gutter-sm bg-transparent text-espresso-brown border border-espresso-brown rounded-sm uppercase tracking-widest transition-colors duration-state-change ease-state-change hover:bg-soft-cream shrink-0 self-start md:self-auto">
+              <span class="font-label text-label-md">Explore the Gallery</span>
+            </button>
+          </div>
+
+          <!-- Asymmetrical Editorial Grid -->
+          <div class="grid grid-cols-12 gap-gutter-lg">
+            <div class="col-span-12 md:col-span-7 flex flex-col gap-gutter-lg">
+              <figure class="rounded-md overflow-hidden bg-soft-cream group cursor-pointer" data-open-lightbox="0">
+                <div class="overflow-hidden">
+                  <img src="images/image_9.png" alt="Sunlit MAISON SELU salon interior with arched mirrors and cream chairs" class="w-full aspect-[4/3] object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-[1.03]">
+                </div>
+                <figcaption class="py-gutter-sm px-gutter-md flex items-center justify-between gap-gutter-sm">
+                  <span class="font-body text-body-sm text-espresso-muted">Calm, sunlit styling suites designed for unhurried care.</span>
+                  <span class="font-label text-label-sm uppercase text-espresso-muted shrink-0">The Studio</span>
+                </figcaption>
+              </figure>
+              <div class="grid grid-cols-2 gap-gutter-lg">
+                <button type="button" data-open-lightbox="1" class="rounded-md overflow-hidden bg-soft-cream group text-left">
+                  <img src="images/image_3.png" alt="Minimalist nude manicure detail" class="w-full aspect-square object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-[1.03]">
+                </button>
+                <button type="button" data-open-lightbox="2" class="rounded-md overflow-hidden bg-soft-cream group text-left">
+                  <img src="images/image_10.png" alt="Curated amber glass skincare bottles on travertine" class="w-full aspect-square object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-[1.03]">
+                </button>
+              </div>
+            </div>
+
+            <div class="col-span-12 md:col-span-5 flex flex-col gap-gutter-lg">
+              <figure class="rounded-md overflow-hidden bg-soft-cream group cursor-pointer" data-open-lightbox="3">
+                <div class="overflow-hidden">
+                  <img src="images/image_11.png" alt="Stylist finishing soft waves in natural daylight" class="w-full aspect-[3/4] object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-[1.03]">
+                </div>
+                <figcaption class="py-gutter-sm px-gutter-md">
+                  <span class="font-body text-body-sm text-espresso-muted">Soft movement and effortless finishing touches.</span>
+                </figcaption>
+              </figure>
+              <button type="button" data-open-lightbox="4" class="rounded-md overflow-hidden bg-soft-cream group text-left">
+                <img src="images/image_4.png" alt="Relaxing facial treatment moment" class="w-full aspect-[4/3] object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-[1.03]">
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT SECTION -->
+      <section id="about" class="bg-soft-cream py-section-md md:py-section-lg border-y border-hairline">
+        <div class="max-w-[1280px] mx-auto px-gutter-md sm:px-gutter-xl grid grid-cols-12 gap-gutter-xl items-center">
+          <div class="col-span-12 lg:col-span-5">
+            <div class="rounded-xl overflow-hidden bg-warm-ivory border border-hairline aspect-[3/4]">
+              <img src="images/image_12.png" alt="Woman relaxing in the sunlit MAISON SELU lounge" class="w-full h-full object-cover">
+            </div>
+          </div>
+
+          <div class="col-span-12 lg:col-span-7 flex flex-col gap-gutter-lg lg:pl-gutter-xl">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md uppercase text-deep-burgundy">A Different Kind of Beauty Experience.</span>
+              <h2 class="font-display text-display-lg-mobile md:text-display-lg text-espresso-brown text-balance">Because Feeling Good Never Goes Out of Style.</h2>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md max-w-prose">
+              <p class="font-body text-body-lg text-espresso-muted text-pretty">
+                At MAISON SELU, beauty is personal. We believe the best beauty experience begins with listening, understanding your preferences and making you feel completely at ease.
+              </p>
+              <p class="font-body text-body-lg text-espresso-muted text-pretty">
+                Whether you&#39;re here for a new hairstyle, a fresh manicure or a relaxing facial, we&#39;re here to make your time feel special.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-lg py-gutter-lg border-y border-hairline">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md uppercase text-espresso-brown">Personalized Care</span>
+                <p class="font-body text-body-sm text-espresso-muted">Beauty experiences designed around your preferences.</p>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md uppercase text-espresso-brown">Thoughtful Details</span>
+                <p class="font-body text-body-sm text-espresso-muted">A focus on comfort, quality and the little things.</p>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md uppercase text-espresso-brown">Your Own Moment</span>
+                <p class="font-body text-body-sm text-espresso-muted">A welcoming space to pause and feel refreshed.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHY CLIENTS LOVE THE EXPERIENCE -->
+      <section class="bg-warm-ivory py-section-md md:py-section-lg">
+        <div class="max-w-[1280px] mx-auto px-gutter-md sm:px-gutter-xl flex flex-col gap-gutter-xl">
+          <header class="text-center max-w-xl mx-auto">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-espresso-brown text-balance">Little Details. A Better Experience.</h2>
+          </header>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+            <div class="flex flex-col items-center text-center gap-gutter-sm p-gutter-lg border-t border-champagne">
+              <span class="material-symbols-outlined text-headline-md text-deep-burgundy" aria-hidden="true">person_check</span>
+              <h3 class="font-title text-title-lg text-espresso-brown">Care That Feels Personal.</h3>
+            </div>
+            <div class="flex flex-col items-center text-center gap-gutter-sm p-gutter-lg border-t border-champagne">
+              <span class="material-symbols-outlined text-headline-md text-deep-burgundy" aria-hidden="true">wb_twilight</span>
+              <h3 class="font-title text-title-lg text-espresso-brown">A Relaxing Atmosphere.</h3>
+            </div>
+            <div class="flex flex-col items-center text-center gap-gutter-sm p-gutter-lg border-t border-champagne">
+              <span class="material-symbols-outlined text-headline-md text-deep-burgundy" aria-hidden="true">schedule</span>
+              <h3 class="font-title text-title-lg text-espresso-brown">Beauty That Fits Your Lifestyle.</h3>
+            </div>
+            <div class="flex flex-col items-center text-center gap-gutter-sm p-gutter-lg border-t border-champagne">
+              <span class="material-symbols-outlined text-headline-md text-deep-burgundy" aria-hidden="true">diamond</span>
+              <h3 class="font-title text-title-lg text-espresso-brown">Thoughtful Attention to Detail.</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MEMBERSHIP SECTION -->
+      <section id="membership" class="bg-soft-cream py-section-md md:py-section-lg border-t border-hairline">
+        <div class="max-w-[1280px] mx-auto px-gutter-md sm:px-gutter-xl flex flex-col gap-gutter-xl">
+          <header class="text-center max-w-2xl mx-auto flex flex-col gap-gutter-sm items-center">
+            <span class="font-label text-label-md uppercase text-deep-burgundy">Maison Memberships</span>
+            <h2 class="font-display text-display-lg-mobile md:text-display-lg text-espresso-brown text-balance">Your Beauty Routine, Elevated.</h2>
+            <p class="font-body text-body-lg text-espresso-muted text-pretty">
+              Make a little more room for yourself with beauty memberships designed to fit your lifestyle.
+            </p>
+          </header>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-xl items-stretch">
+            <!-- ESSENTIAL -->
+            <article class="bg-pure-white border border-hairline rounded-md p-gutter-xl flex flex-col gap-gutter-lg">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-espresso-muted">Monthly Ritual</span>
+                <h3 class="font-headline text-headline-md text-espresso-brown uppercase">Essential</h3>
+                <p class="font-headline text-headline-lg text-espresso-brown pt-gutter-xs">$[Rate] <span class="font-body text-body-sm text-espresso-muted">/ month</span></p>
+              </header>
+              <ul class="flex flex-col gap-gutter-sm py-gutter-md border-t border-hairline flex-1">
+                <li class="flex items-center gap-gutter-sm"><span class="w-1.5 h-1.5 rounded-full bg-champagne shrink-0" aria-hidden="true"></span><span class="font-body text-body-md text-espresso-brown">One signature blowout or classic manicure</span></li>
+                <li class="flex items-center gap-gutter-sm"><span class="w-1.5 h-1.5 rounded-full bg-champagne shrink-0" aria-hidden="true"></span><span class="font-body text-body-md text-espresso-brown">Priority appointment scheduling</span></li>
+                <li class="flex items-center gap-gutter-sm"><span class="w-1.5 h-1.5 rounded-full bg-champagne shrink-0" aria-hidden="true"></span><span class="font-body text-body-md text-espresso-brown">Member privilege on additional services</span></li>
+              </ul>
+              <button type="button" data-open-booking data-booking-service="Essential Membership" class="inline-flex items-center justify-center px-gutter-lg py-gutter-md bg-transparent text-espresso-brown border border-espresso-brown rounded-sm uppercase tracking-widest hover:bg-soft-cream transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-md">Select Essential</span>
+              </button>
+            </article>
+
+            <!-- SIGNATURE (HIGHLIGHTED) -->
+            <article class="bg-pure-white border-2 border-deep-burgundy rounded-md p-gutter-xl flex flex-col gap-gutter-lg shadow-md">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-deep-burgundy">Most Loved</span>
+                <h3 class="font-headline text-headline-md text-espresso-brown uppercase">Signature</h3>
+                <p class="font-headline text-headline-lg text-espresso-brown pt-gutter-xs">$[Rate] <span class="font-body text-body-sm text-espresso-muted">/ month</span></p>
+              </header>
+              <ul class="flex flex-col gap-gutter-sm py-gutter-md border-t border-hairline flex-1">
+                <li class="flex items-center gap-gutter-sm"><span class="w-1.5 h-1.5 rounded-full bg-deep-burgundy shrink-0" aria-hidden="true"></span><span class="font-body text-body-md text-espresso-brown">Two monthly hair, nail, or facial rituals</span></li>
+                <li class="flex items-center gap-gutter-sm"><span class="w-1.5 h-1.5 rounded-full bg-deep-burgundy shrink-0" aria-hidden="true"></span><span class="font-body text-body-md text-espresso-brown">Complimentary conditioning or hydration add-on</span></li>
+                <li class="flex items-center gap-gutter-sm"><span class="w-1.5 h-1.5 rounded-full bg-deep-burgundy shrink-0" aria-hidden="true"></span><span class="font-body text-body-md text-espresso-brown">Dedicated concierge booking access</span></li>
+                <li class="flex items-center gap-gutter-sm"><span class="w-1.5 h-1.5 rounded-full bg-deep-burgundy shrink-0" aria-hidden="true"></span><span class="font-body text-body-md text-espresso-brown">Guest pass privileges once per season</span></li>
+              </ul>
+              <button type="button" data-open-booking data-booking-service="Signature Membership" class="inline-flex items-center justify-center px-gutter-lg py-gutter-md bg-deep-burgundy text-pure-white rounded-sm uppercase tracking-widest hover:bg-burgundy-hover transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-md">Select Signature</span>
+              </button>
+            </article>
+
+            <!-- LUXE -->
+            <article class="bg-pure-white border border-hairline rounded-md p-gutter-xl flex flex-col gap-gutter-lg">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-espresso-muted">Complete Care</span>
+                <h3 class="font-headline text-headline-md text-espresso-brown uppercase">Luxe</h3>
+                <p class="font-headline text-headline-lg text-espresso-brown pt-gutter-xs">$[Rate] <span class="font-body text-body-sm text-espresso-muted">/ month</span></p>
+              </header>
+              <ul class="flex flex-col gap-gutter-sm py-gutter-md border-t border-hairline flex-1">
+                <li class="flex items-center gap-gutter-sm"><span class="w-1.5 h-1.5 rounded-full bg-champagne shrink-0" aria-hidden="true"></span><span class="font-body text-body-md text-espresso-brown">Full-spectrum monthly hair, nail &amp; facial care</span></li>
+                <li class="flex items-center gap-gutter-sm"><span class="w-1.5 h-1.5 rounded-full bg-champagne shrink-0" aria-hidden="true"></span><span class="font-body text-body-md text-espresso-brown">Private suite option when available</span></li>
+                <li class="flex items-center gap-gutter-sm"><span class="w-1.5 h-1.5 rounded-full bg-champagne shrink-0" aria-hidden="true"></span><span class="font-body text-body-md text-espresso-brown">Seasonal curated home-care gift</span></li>
+              </ul>
+              <button type="button" data-open-booking data-booking-service="Luxe Membership" class="inline-flex items-center justify-center px-gutter-lg py-gutter-md bg-transparent text-espresso-brown border border-espresso-brown rounded-sm uppercase tracking-widest hover:bg-soft-cream transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-md">Select Luxe</span>
+              </button>
+            </article>
+          </div>
+
+          <div class="text-center">
+            <button type="button" data-open-booking data-booking-service="Membership Inquiry" class="inline-flex items-center gap-gutter-sm text-deep-burgundy border-b border-champagne pb-gutter-xs hover:text-burgundy-hover transition-colors duration-state-change ease-state-change">
+              <span class="font-label text-label-md uppercase">Explore Memberships</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_right_alt</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- TESTIMONIAL SECTION -->
+      <section class="bg-soft-cream py-section-md md:py-section-lg border-t border-hairline">
+        <div class="max-w-3xl mx-auto px-gutter-md sm:px-gutter-xl text-center flex flex-col items-center gap-gutter-lg">
+          <span class="font-label text-label-md uppercase text-deep-burgundy">A Few Lovely Words.</span>
+          <span class="font-display text-display-xl text-champagne leading-none" aria-hidden="true">“</span>
+
+          <blockquote id="testimonial-quote" aria-live="polite" class="font-headline text-headline-lg-mobile md:text-headline-lg text-espresso-brown text-balance transition-opacity duration-surface-enter">
+            Every visit feels like stepping out of the rush and into a calm, sunlit room where someone genuinely listens. My hair has never looked healthier.
+          </blockquote>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <span id="testimonial-author" class="font-label text-label-md uppercase text-espresso-brown">Claire M. · Sample Preview</span>
+            <span id="testimonial-service" class="font-body text-body-sm text-espresso-muted">Hair Styling &amp; Color</span>
+          </div>
+
+          <div class="flex items-center gap-gutter-md pt-gutter-sm">
+            <button id="testimonial-prev" type="button" aria-label="Previous testimonial" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-hairline bg-pure-white text-espresso-brown hover:border-espresso-brown transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+            </button>
+            <div id="testimonial-dots" class="flex items-center gap-2" aria-label="Testimonial slides"></div>
+            <button id="testimonial-next" type="button" aria-label="Next testimonial" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-hairline bg-pure-white text-espresso-brown hover:border-espresso-brown transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- BOOKING CTA SECTION -->
+      <section id="book" class="bg-deep-burgundy py-section-md md:py-section-lg text-center">
+        <div class="max-w-2xl mx-auto px-gutter-md sm:px-gutter-xl flex flex-col items-center gap-gutter-lg">
+          <span class="w-12 h-px bg-champagne" aria-hidden="true"></span>
+          <h2 class="font-display text-display-lg-mobile md:text-display-lg text-warm-ivory text-balance">
+            Ready for a Little Time for You?
+          </h2>
+          <p class="font-body text-body-lg text-muted-blush text-pretty">
+            Your next beauty experience is just one appointment away.
+          </p>
+          <button type="button" data-open-booking data-booking-service="General Consultation" class="inline-flex items-center justify-center px-gutter-xl py-gutter-md bg-warm-ivory text-deep-burgundy rounded-sm uppercase tracking-widest hover:bg-pure-white transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-md">Book Your Appointment</span>
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-warm-ivory border-t border-hairline pt-section-md pb-gutter-xl">
+      <div class="max-w-[1280px] mx-auto px-gutter-md sm:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+          <!-- Brand Column -->
+          <div class="md:col-span-4 flex flex-col gap-gutter-md">
+            <span class="font-headline text-headline-md text-espresso-brown tracking-widest uppercase">MAISON SELU</span>
+            <p class="font-body text-body-md text-espresso-muted">Beauty That Feels Like You.</p>
+            <div class="flex flex-col gap-gutter-xs pt-gutter-xs">
+              <span class="font-body text-body-sm text-espresso-muted">[Studio Street Address, City, State]</span>
+              <span class="font-body text-body-sm text-espresso-muted">[Phone Number] · [concierge@maisonselu.com]</span>
+            </div>
+            <!-- Social Icons -->
+            <div class="flex items-center gap-gutter-md pt-gutter-xs">
+              <a href="#instagram" aria-label="Instagram" class="text-espresso-brown hover:text-deep-burgundy transition-colors duration-state-change ease-state-change">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1"></circle></svg>
+              </a>
+              <a href="#facebook" aria-label="Facebook" class="text-espresso-brown hover:text-deep-burgundy transition-colors duration-state-change ease-state-change">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+              </a>
+              <a href="#pinterest" aria-label="Pinterest" class="text-espresso-brown hover:text-deep-burgundy transition-colors duration-state-change ease-state-change">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M8 20l2.5-7.5M10.5 12.5c-.5-1.5.5-4 2.5-4 2 0 2.5 1.5 2 3-.5 1.5-1.5 3-3 3-.8 0-1.3-.5-1.5-2z"></path></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Navigation -->
+          <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md uppercase text-espresso-brown">Studio</span>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="#home" class="text-espresso-muted hover:text-deep-burgundy font-body text-body-sm">Home</a></li>
+              <li><a href="#about" class="text-espresso-muted hover:text-deep-burgundy font-body text-body-sm">About</a></li>
+              <li><a href="#transformations" class="text-espresso-muted hover:text-deep-burgundy font-body text-body-sm">Transformations</a></li>
+              <li><a href="#gallery" class="text-espresso-muted hover:text-deep-burgundy font-body text-body-sm">Gallery</a></li>
+              <li><a href="#membership" class="text-espresso-muted hover:text-deep-burgundy font-body text-body-sm">Membership</a></li>
+            </ul>
+          </div>
+
+          <!-- Services -->
+          <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md uppercase text-espresso-brown">Services</span>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="#services" class="text-espresso-muted hover:text-deep-burgundy font-body text-body-sm">Hair</a></li>
+              <li><a href="#services" class="text-espresso-muted hover:text-deep-burgundy font-body text-body-sm">Nails</a></li>
+              <li><a href="#services" class="text-espresso-muted hover:text-deep-burgundy font-body text-body-sm">Skincare</a></li>
+            </ul>
+          </div>
+
+          <!-- Newsletter -->
+          <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+            <span class="font-headline text-headline-sm text-espresso-brown">A Little Beauty in Your Inbox.</span>
+            <p class="font-body text-body-sm text-espresso-muted">Seasonal care notes, studio openings, and quiet inspiration.</p>
+            <form id="newsletter-form" class="flex flex-col sm:flex-row gap-gutter-sm pt-gutter-xs">
+              <label class="sr-only" for="footer-email">Email address</label>
+              <input id="footer-email" type="email" required placeholder="you@example.com" class="flex-1 px-gutter-md py-gutter-sm bg-pure-white border border-hairline rounded-sm font-body text-body-sm text-espresso-brown placeholder:text-espresso-muted focus:border-deep-burgundy focus:ring-0">
+              <button type="submit" class="px-gutter-lg py-gutter-sm bg-deep-burgundy text-pure-white rounded-sm uppercase tracking-widest hover:bg-burgundy-hover transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-md">Subscribe</span>
+              </button>
+            </form>
+            <p id="newsletter-feedback" class="hidden font-body text-body-sm text-deep-burgundy" role="status"></p>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg border-t border-hairline flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+          <span class="font-body text-body-sm text-espresso-muted">© 2026 MAISON SELU. All rights reserved.</span>
+          <div class="flex flex-wrap items-center justify-center gap-gutter-lg">
+            <a href="#privacy" class="text-espresso-muted hover:text-espresso-brown font-body text-body-sm">Privacy Policy</a>
+            <a href="#terms" class="text-espresso-muted hover:text-espresso-brown font-body text-body-sm">Terms</a>
+            <a href="#cancellation" class="text-espresso-muted hover:text-espresso-brown font-body text-body-sm">Cancellation Policy</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- BOOKING MODAL -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-espresso-brown/60 backdrop-blur-sm p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="booking-modal-title">
+    <div class="bg-warm-ivory border border-hairline rounded-lg max-w-lg w-full p-gutter-lg sm:p-gutter-xl shadow-xl relative max-h-[90vh] overflow-y-auto">
+      <button id="booking-modal-close" type="button" aria-label="Close booking dialog" class="absolute top-gutter-md right-gutter-md w-9 h-9 inline-flex items-center justify-center rounded-full text-espresso-muted hover:text-espresso-brown hover:bg-soft-cream transition-colors">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+
+      <div id="booking-form-view" class="flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs pr-8">
+          <span class="font-label text-label-sm uppercase text-deep-burgundy">Concierge Request</span>
+          <h2 id="booking-modal-title" class="font-display text-headline-lg text-espresso-brown">Reserve Your Moment.</h2>
+          <p class="font-body text-body-sm text-espresso-muted">Share your preferred service and timing, and our studio concierge will confirm your appointment.</p>
+        </div>
+
+        <form id="booking-form" class="flex flex-col gap-gutter-md pt-gutter-xs">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="booking-service" class="font-label text-label-sm uppercase text-espresso-brown">Experience</label>
+            <select id="booking-service" class="px-gutter-md py-gutter-sm bg-pure-white border border-hairline rounded-sm font-body text-body-sm text-espresso-brown focus:border-deep-burgundy focus:ring-0">
+              <option value="General Consultation">General Consultation</option>
+              <option value="Hair Styling & Color">Hair Styling &amp; Color</option>
+              <option value="Nail Care & Artistry">Nail Care &amp; Artistry</option>
+              <option value="Skincare & Facials">Skincare &amp; Facials</option>
+              <option value="Essential Membership">Essential Membership</option>
+              <option value="Signature Membership">Signature Membership</option>
+              <option value="Luxe Membership">Luxe Membership</option>
+              <option value="Membership Inquiry">Membership Inquiry</option>
+            </select>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="booking-name" class="font-label text-label-sm uppercase text-espresso-brown">Full Name</label>
+              <input id="booking-name" type="text" required placeholder="Claire Miller" class="px-gutter-md py-gutter-sm bg-pure-white border border-hairline rounded-sm font-body text-body-sm text-espresso-brown placeholder:text-espresso-muted/60 focus:border-deep-burgundy focus:ring-0">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="booking-email" class="font-label text-label-sm uppercase text-espresso-brown">Email</label>
+              <input id="booking-email" type="email" required placeholder="you@example.com" class="px-gutter-md py-gutter-sm bg-pure-white border border-hairline rounded-sm font-body text-body-sm text-espresso-brown placeholder:text-espresso-muted/60 focus:border-deep-burgundy focus:ring-0">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="booking-date" class="font-label text-label-sm uppercase text-espresso-brown">Preferred Date</label>
+              <input id="booking-date" type="date" required class="px-gutter-md py-gutter-sm bg-pure-white border border-hairline rounded-sm font-body text-body-sm text-espresso-brown focus:border-deep-burgundy focus:ring-0">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="booking-window" class="font-label text-label-sm uppercase text-espresso-brown">Time Window</label>
+              <select id="booking-window" class="px-gutter-md py-gutter-sm bg-pure-white border border-hairline rounded-sm font-body text-body-sm text-espresso-brown focus:border-deep-burgundy focus:ring-0">
+                <option value="Morning (9:00 AM – 12:00 PM)">Morning (9:00 AM – 12:00 PM)</option>
+                <option value="Afternoon (12:00 PM – 4:00 PM)">Afternoon (12:00 PM – 4:00 PM)</option>
+                <option value="Evening (4:00 PM – 7:00 PM)">Evening (4:00 PM – 7:00 PM)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="booking-notes" class="font-label text-label-sm uppercase text-espresso-brown">Notes (Optional)</label>
+            <textarea id="booking-notes" rows="2" placeholder="Share any preferences, hair/skin goals, or stylist requests..." class="px-gutter-md py-gutter-sm bg-pure-white border border-hairline rounded-sm font-body text-body-sm text-espresso-brown placeholder:text-espresso-muted/60 focus:border-deep-burgundy focus:ring-0"></textarea>
+          </div>
+
+          <button type="submit" class="mt-gutter-xs w-full inline-flex items-center justify-center px-gutter-xl py-gutter-md bg-deep-burgundy text-pure-white rounded-sm uppercase tracking-widest hover:bg-burgundy-hover transition-colors duration-state-change">
+            <span class="font-label text-label-md">Request Appointment</span>
+          </button>
+        </form>
+      </div>
+
+      <div id="booking-success-view" class="hidden flex-col items-center text-center gap-gutter-md py-gutter-lg">
+        <span class="w-12 h-12 rounded-full bg-soft-cream border border-champagne flex items-center justify-center text-deep-burgundy">
+          <span class="material-symbols-outlined text-[24px]" aria-hidden="true">check</span>
+        </span>
+        <h3 class="font-display text-headline-lg text-espresso-brown">Request Received.</h3>
+        <p id="booking-success-copy" class="font-body text-body-md text-espresso-muted text-pretty">
+          Thank you. Our concierge will follow up shortly to finalize your appointment.
+        </p>
+        <button id="booking-done-btn" type="button" class="mt-gutter-sm inline-flex items-center justify-center px-gutter-xl py-gutter-sm bg-deep-burgundy text-pure-white rounded-sm uppercase tracking-widest hover:bg-burgundy-hover transition-colors">
+          <span class="font-label text-label-md">Return to Studio</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- GALLERY LIGHTBOX MODAL -->
+  <div id="gallery-lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-espresso-brown/85 backdrop-blur-sm p-gutter-md" role="dialog" aria-modal="true" aria-label="Editorial Gallery Lightbox">
+    <button id="lightbox-close" type="button" aria-label="Close gallery" class="absolute top-gutter-lg right-gutter-lg w-10 h-10 rounded-full bg-warm-ivory/90 text-espresso-brown hover:bg-pure-white inline-flex items-center justify-center transition-colors">
+      <span class="material-symbols-outlined" aria-hidden="true">close</span>
+    </button>
+
+    <div class="max-w-4xl w-full flex flex-col items-center gap-gutter-md">
+      <div class="relative w-full flex items-center justify-center">
+        <button id="lightbox-prev" type="button" aria-label="Previous image" class="absolute left-2 sm:-left-14 w-10 h-10 rounded-full bg-warm-ivory/90 text-espresso-brown hover:bg-pure-white inline-flex items-center justify-center transition-colors">
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_back</span>
+        </button>
+        <img id="lightbox-img" src="" alt="" class="max-h-[75vh] w-auto rounded-md object-contain shadow-2xl border border-champagne/30">
+        <button id="lightbox-next" type="button" aria-label="Next image" class="absolute right-2 sm:-right-14 w-10 h-10 rounded-full bg-warm-ivory/90 text-espresso-brown hover:bg-pure-white inline-flex items-center justify-center transition-colors">
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+        </button>
+      </div>
+      <p id="lightbox-caption" class="font-body text-body-md text-warm-ivory text-center"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
